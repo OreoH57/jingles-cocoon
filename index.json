@@ -1,0 +1,13 @@
+{
+  "name": "Jingles Cocoon Aurelien",
+  "entries": [
+    { "game": "Pokemon Rouge Feu", "file": "jingles/gba/pokemon-rouge-feu.mp3" },
+    { "game": "Pokemon FireRed", "file": "jingles/gba/pokemon-rouge-feu.mp3" },
+    { "game": "The Legend of Zelda The Minish Cap", "file": "jingles/gba/zelda-minish-cap.mp3" },
+    { "game": "Mario Kart Super Circuit", "file": "jingles/gba/mario-kart-super-circuit.mp3" },
+    { "game": "Rayman 3", "file": "jingles/ps2/rayman-3.mp3" },
+    { "game": "Need for Speed Most Wanted", "file": "jingles/ps2/need-for-speed-most-wanted.mp3" },
+    { "game": "Resident Evil 4", "file": "jingles/ps2/resident-evil-4.mp3" },
+    { "game": "Mario Kart 8 Deluxe", "file": "jingles/switch/mario-kart-8-deluxe.mp3" }
+  ]
+}
